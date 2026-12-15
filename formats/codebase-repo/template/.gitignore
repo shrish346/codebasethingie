@@ -1,0 +1,10 @@
+node_modules/
+dist/
+coverage/
+.grader/session.json
+.grader/history.jsonl
+.grader/results/
+server/tests/__hidden__/
+client/src/__hidden__/
+.DS_Store
+.grader/help.log

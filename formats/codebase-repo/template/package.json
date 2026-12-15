@@ -1,0 +1,22 @@
+{
+  "name": "{{SLUG}}",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "test": "node .grader/run-tests.js",
+    "test:server": "npm --workspace server test",
+    "test:client": "npm --workspace client test",
+    "dev": "node .grader/dev.js",
+    "timer:start": "node .grader/timer.js start",
+    "timer": "node .grader/timer.js",
+    "grade": "node .grader/grade.js",
+    "reset": "node .grader/reset.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

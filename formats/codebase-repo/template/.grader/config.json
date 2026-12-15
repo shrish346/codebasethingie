@@ -1,0 +1,4 @@
+{
+  "limitMinutes": {{MINUTES}},
+  "assistant": "{{ASSISTANT}}"
+}
